@@ -17,7 +17,7 @@ C'est pourquoi on a la possibilité de déclarer une configuration pour chaque a
 
 ## Interface dans GLPI
 
-!client_first_tab_FR.png!
+![Configuration serveur](https://github.com/yllen/webservices/blob/master/client_first_tab_FR.png)
 
 ----------
 
